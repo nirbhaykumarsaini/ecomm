@@ -1,0 +1,17 @@
+{
+  "name": "shiprocket-node-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shiprocket API integration in Node.js (auth, orders, couriers, shipments, labels/manifests/invoice, tracking, pickup, returns/exchange, webhook receiver).",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0"
+  }
+}
+
